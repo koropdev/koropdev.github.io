@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — Korop Development</title>
-    <meta name="description" content="Privacy Policy for Korop Development apps, including Push up Scroll down.">
+    <meta name="description" content="Privacy Policy for Korop Development apps, including PawsToScroll.">
     <meta name="robots" content="index, follow">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231a1f2e'/%3E%3Ctext x='50' y='66' font-family='-apple-system,Segoe UI,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='%2392d2ff'%3EK%3C/text%3E%3C/svg%3E">
@@ -30,20 +30,20 @@
             <div class="container narrow">
                 <p class="eyebrow">Legal</p>
                 <h1>Privacy Policy</h1>
-                <p class="muted"><strong>Effective date:</strong> May 12, 2026 &middot; <strong>Last updated:</strong> May 25, 2026</p>
+                <p class="muted"><strong>Effective date:</strong> May 12, 2026 &middot; <strong>Last updated:</strong> August 18, 2026</p>
 
                 <p>
                     This Privacy Policy explains how <strong>Korop Development</strong>
                     ("we", "us", "our") — an independent software studio operated by
                     Yaroslav Karaiev — collects, uses, and protects information when you
-                    use our mobile applications, including <strong>Push up Scroll down</strong>
+                    use our mobile applications, including <strong>PawsToScroll</strong>
                     (collectively, the "Apps"), and this website (the "Site").
                 </p>
 
                 <p>
-                    We respect your privacy and aim to collect as little data as possible.
-                    Where data is processed, it is processed by trusted third parties
-                    (Google) under their own privacy policies, listed below.
+                    <strong>We do not collect any data.</strong> The Apps have no analytics,
+                    no advertising, no crash reporting, no accounts and no servers of our own.
+                    Everything the Apps produce stays on your device.
                 </p>
 
                 <h2>1. Who we are</h2>
@@ -63,62 +63,17 @@
                     contents of your message, used only to respond to you.
                 </p>
 
-                <h3>2.2 Information collected automatically by third-party SDKs</h3>
+                <h3>2.2 Information collected automatically</h3>
                 <p>
-                    To keep the Apps free, stable, and improvable, we integrate the
-                    following third-party services. Each of them collects certain technical
-                    information directly from your device:
-                </p>
-
-                <h4>Google AdMob (advertising)</h4>
-                <p>
-                    Some Apps display advertising provided by Google AdMob. AdMob may
-                    collect: device advertising identifier (Android Advertising ID), IP
-                    address, coarse location derived from IP, device type and operating
-                    system version, app version, and ad interaction events. This is used
-                    to serve and measure ads, including personalized ads where you have
-                    consented.
+                    <strong>None.</strong> The Apps contain no third-party analytics,
+                    advertising, attribution or crash-reporting SDKs. We do not use Google
+                    AdMob, Firebase Analytics, Firebase Crashlytics or any comparable
+                    service. No advertising identifier, device identifier, IP-derived
+                    location or usage event is transmitted to us or to anyone else.
                 </p>
                 <p>
-                    Learn more:
-                    <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads &amp; Privacy</a>.
-                    You can reset or limit your advertising ID in Android settings under
-                    <em>Settings &rarr; Privacy &rarr; Ads</em>.
-                </p>
-
-                <h4>Firebase Analytics</h4>
-                <p>
-                    Firebase Analytics, a Google service, collects aggregated, pseudonymous
-                    usage data such as: app open events, screens visited, session duration,
-                    device model, OS version, language, country (derived from IP), and a
-                    randomly generated installation identifier. We use this only to
-                    understand how the Apps are used and to prioritize improvements. We
-                    never receive your name, email, phone number, or precise location
-                    through Analytics.
-                </p>
-                <p>
-                    Learn more:
-                    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>.
-                </p>
-
-                <h4>Firebase Crashlytics</h4>
-                <p>
-                    When the App crashes, Firebase Crashlytics collects a crash report
-                    containing: stack trace, device model, OS version, app version, and a
-                    randomly generated installation identifier. This is used exclusively
-                    to diagnose and fix crashes. Crash reports do not include your name,
-                    email, or content you have entered into the App.
-                </p>
-
-                <h4>Google Play Billing</h4>
-                <p>
-                    If an App offers in-app purchases or subscriptions, payment processing
-                    is handled entirely by <strong>Google Play Billing</strong>. We do not
-                    receive or store your payment card details. We only receive a
-                    confirmation that a purchase was made and a Google-issued purchase
-                    token, used to unlock the relevant feature on your device. Refer to
-                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
-                    for details on how Google processes payment information.
+                    The Apps make no network requests for the purpose of collecting data.
+                    They are fully functional offline.
                 </p>
 
                 <h3>2.3 Information stored only on your device</h3>
@@ -131,7 +86,7 @@
 
                 <h3>2.4 Camera</h3>
                 <p>
-                    Push up Scroll down uses your device's camera to count exercise
+                    PawsToScroll uses your device's camera to count exercise
                     repetitions (push-ups, squats) in real time using on-device pose
                     detection (Google ML Kit). <strong>The camera feed is processed
                     entirely on your device and is never recorded, stored, or transmitted
@@ -139,13 +94,28 @@
                     phone.
                 </p>
 
+                <h3>2.5 Permissions the App requests</h3>
+                <p>
+                    PawsToScroll asks for permissions that look sensitive, so here is exactly
+                    what each one is used for:
+                </p>
+                <ul>
+                    <li><strong>Usage access</strong> — to detect which app is currently in the
+                        foreground, so a blocked app can be closed when your earned balance is
+                        zero. The App reads only the package name of the app in front. It does
+                        not read content, messages, passwords or browsing history, and this
+                        information never leaves your device.</li>
+                    <li><strong>Display over other apps</strong> — to show the blocking screen
+                        on top of a blocked app.</li>
+                    <li><strong>Camera</strong> — to count exercise repetitions, as described in
+                        section 2.4. Active only during a workout.</li>
+                    <li><strong>Notifications</strong> — to display the ongoing notification
+                        required by Android for the background blocking service.</li>
+                </ul>
+
                 <h2>3. How we use information</h2>
                 <ul>
-                    <li>To provide and operate the Apps.</li>
-                    <li>To diagnose and fix crashes and bugs (via Crashlytics).</li>
-                    <li>To understand aggregate usage patterns and improve the Apps (via Analytics).</li>
-                    <li>To display ads (via AdMob), where applicable.</li>
-                    <li>To process purchases (via Google Play Billing), where applicable.</li>
+                    <li>To provide and operate the Apps, using data that stays on your device.</li>
                     <li>To respond to your support requests when you email us.</li>
                 </ul>
                 <p>
@@ -159,28 +129,25 @@
                     rely on the following legal bases for processing:
                 </p>
                 <ul>
-                    <li><strong>Legitimate interests</strong> — for crash reporting and aggregated analytics, to keep the Apps stable and useful.</li>
-                    <li><strong>Consent</strong> — for personalized advertising and any optional tracking. You can withdraw consent at any time through the in-app consent dialog or Android system settings.</li>
-                    <li><strong>Contract performance</strong> — for processing purchases through Google Play Billing.</li>
+                    <li><strong>Legitimate interests</strong> — to answer support emails you send us.</li>
                 </ul>
+                <p>
+                    Because the Apps collect no personal data, no other processing takes place.
+                </p>
 
                 <h2>5. Sharing of information</h2>
                 <p>
                     We do not share personal data with third parties except:
                 </p>
                 <ul>
-                    <li>With Google (AdMob, Firebase, Play Billing) as described above, in their role as processors / independent controllers under their own policies.</li>
                     <li>When required by law, court order, or to protect legal rights.</li>
                 </ul>
 
                 <h2>6. Data retention</h2>
                 <p>
                     Locally-stored data remains on your device until you delete it or
-                    uninstall the App. Analytics and Crashlytics data are retained by
-                    Google for the periods described in their documentation (typically
-                    up to 14 months for Analytics events and 90 days for Crashlytics
-                    crash logs). Support emails are kept for as long as needed to resolve
-                    the matter and a reasonable period afterwards.
+                    uninstall the App. We hold no copy of it. Support emails are kept for as
+                    long as needed to resolve the matter and a reasonable period afterwards.
                 </p>
 
                 <h2>7. Your rights</h2>
@@ -192,7 +159,6 @@
                     <li>Request access to the personal data we hold about you.</li>
                     <li>Request correction or deletion of your personal data.</li>
                     <li>Object to or restrict processing.</li>
-                    <li>Withdraw consent for personalized ads at any time.</li>
                     <li>Lodge a complaint with your local data protection authority.</li>
                 </ul>
                 <p>
@@ -211,19 +177,16 @@
 
                 <h2>9. Security</h2>
                 <p>
-                    We rely on the security infrastructure of Google services for all data
-                    transmission and storage outside your device. On-device data is
-                    protected by Android's standard application sandbox. No method of
-                    transmission over the Internet is 100% secure, so we cannot guarantee
-                    absolute security.
+                    All App data stays on your device, protected by Android's standard
+                    application sandbox. Since nothing is transmitted, there is no data in
+                    transit to intercept.
                 </p>
 
                 <h2>10. International transfers</h2>
                 <p>
-                    The third-party services we use (Google AdMob, Firebase, Google Play
-                    Billing) may process data in countries outside your country of
-                    residence, including the United States. Google relies on appropriate
-                    safeguards (such as Standard Contractual Clauses) for these transfers.
+                    Because the Apps transmit no personal data, no international transfer
+                    of your data takes place. The only exception is an email you choose to
+                    send us, which is processed by our email provider.
                 </p>
 
                 <h2>11. Changes to this Privacy Policy</h2>

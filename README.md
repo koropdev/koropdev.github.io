@@ -1,8 +1,7 @@
 # Korop Development — website
 
 Static website for **Korop Development** studio. Hosts a landing page about the
-studio and a Privacy Policy required by Google Play for the **Push up Scroll
-down** Android app.
+studio and a Privacy Policy required by Google Play for the **PawsToScroll** Android app.
 
 ## Files
 
